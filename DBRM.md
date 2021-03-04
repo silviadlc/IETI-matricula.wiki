@@ -1,4 +1,3 @@
 Welcome to the IETI-matricula wiki!
 
-![DB](C:\Users\USUARIO\Pictures\db.png)
-
+![Relational Data Model](https://github.com/silviadlc/IETI-matricula/blob/dev/documentation/db.PNG)
