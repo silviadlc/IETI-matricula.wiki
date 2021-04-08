@@ -10,7 +10,7 @@
 
 ### 4. Diseño admin (7h)
 * Diseñar los wireframes de las nuevas especificaciones: (3h)
-  * Crear vista de detalle de alumno
+  * Crear vista de detalle de alumno (botones para aprobar o rechazar documentos)
   * Añadir semáforos de estado en el apartado de documentación
 * Maquetar las vistas según los wireframes (4h)
 
@@ -27,5 +27,16 @@
 * Input subir archivo, semáforo, etc.
 
 ### 7. Producción a Heroku (3h)
+
+
+***
+
+
+Para el Sprint 2:
+- Formato móvil: Hacer el responsive para verlo desde un teléfono
+- Mensajes: Implementar que se vean en su sitio y de manera correcta
+- Email: Diseñar visualmente la estructura del correo electrónico
+- Comunicación con los distintos equipos
+- Producción a Heroku
 
 
