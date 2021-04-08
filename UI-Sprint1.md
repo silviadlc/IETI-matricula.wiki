@@ -24,6 +24,7 @@
 * Maquetar las diferentes vistas de alumno (7h)
 
 ### 6. Implementar estilos para el diseño de nuevos elementos de la app (2h)
+* Input subir archivo, semáforo, etc.
 
 ### 7. Producción a Heroku (3h)
 
